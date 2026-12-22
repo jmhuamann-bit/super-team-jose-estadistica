@@ -3198,6 +3198,77 @@ const P_JUPITERINO = { k: "#1a1010", r: "#c0502a", y: "#f2d24a", o: "#e8c08a", c
 
 
 /* ---------------------------------------------------------------
+   LOS QUE LE FALTABAN AL CALLAO (14 × 12)
+   El Callao tenía tres bichos para siete preguntas, así que tres errores
+   distintos compartían cara. Estos cuatro cierran la cuenta. La boya y el
+   chaleco vienen del Callao de Eco 2: el fondo del puerto es idéntico byte
+   a byte en los tres repos, así que sus colores ya pelearon contra él.
+   --------------------------------------------------------------- */
+const TABLILLA = [    // la tablilla: confunde la lista del marco muestral con la muestra (14 × 12)
+  "...kkkcckkk...",
+  "..kbbbbbbbbk..",
+  "..kbbbbbbbbk..",
+  "..kbllllllbk..",
+  "..kbbbbbbbbk..",
+  "..kbllllllbk..",
+  "..kbbbbbbbbk..",
+  "..kbllllllbk..",
+  "..kbbbbbbbbk..",
+  "..kbllllllbk..",
+  "..kbbbbbbbbk..",
+  "...kkkkkkkk...",
+];
+const P_TABLILLA = { k: "#0a2224", b: "#28bdbd", l: "#10343a", c: "#cfd8dc" };
+
+const MEGAFONO = [    // el megáfono: quiere encuestar a todos aunque no se pueda (14 × 12)
+  "..............",
+  "...........kk.",
+  "........kkkbdk",
+  ".....kkkbbbbdk",
+  ".kkkkbbbbbbbdk",
+  "kddddbbbbbbbdk",
+  "kddddbbbbbbbdk",
+  "kddddbbbbbbbdk",
+  ".kddkbbbbbbbdk",
+  ".kddkkkkbbbbdk",
+  ".kddk...kkkbdk",
+  "..kk.......kk.",
+];
+const P_MEGAFONO = { k: "#2a0c22", b: "#d94aae", d: "#5c1c48" };
+
+const BOYA = [    // la boya: marca dónde termina el territorio que el PBI cuenta (14 × 12)
+  ".....kllk.....",
+  ".....kmmk.....",
+  "....kvvvvk....",
+  "....kbbbbk....",
+  "....kbbbbk....",
+  "...kbbbbbbk...",
+  "..kbbbbbbbbk..",
+  "..kvvvvvvvvk..",
+  "..kvvvvvvvvk..",
+  "...kbbbbbbk...",
+  "....kbbbbk....",
+  ".....kkkk.....",
+];
+const P_BOYA = { k: "#0b2a1a", b: "#2fc96e", v: "#0e4a2b", m: "#14472e", l: "#ffd84a" };
+
+const CHALECO = [    // el chaleco: cree que ganar plata y decidir bien son lo mismo (14 × 12)
+  ".koook..koook.",
+  ".koook..koook.",
+  "kooook..kooook",
+  "koooookkoooook",
+  "kooooooooooook",
+  "kookooooookook",
+  "kooooooooooook",
+  "kssssssssssssk",
+  "kooooooooooook",
+  "koooooppoooook",
+  "kppppppppppppk",
+  ".kkkkkkkkkkkk.",
+];
+const P_CHALECO = { k: "#20240e", o: "#b4d62e", p: "#7a9418", s: "#3c4a20" };
+
+/* ---------------------------------------------------------------
    REGISTRO Y COCINADO
    --------------------------------------------------------------- */
 const DEFINICIONES = {
@@ -3209,6 +3280,10 @@ const DEFINICIONES = {
   ancla:        [ANCLA, P_ANCLA],
   contenedor:   [CONTENEDOR, P_CONTE],
   pulpo:        [PULPO, P_PULPO],
+  megafono:     [MEGAFONO, P_MEGAFONO],
+  boya:         [BOYA, P_BOYA],
+  chaleco:      [CHALECO, P_CHALECO],
+  tablilla:     [TABLILLA, P_TABLILLA],
   paloma:       [PALOMA, P_PALOMA],
   cometa:       [COMETA, P_COMETA],
   cono:         [CONO, P_CONO],

@@ -1,138 +1,138 @@
 {
   "nivel": "level1",
   "clase": "Clase 01 · Conceptos generales (Parte 01)",
-  "fuente": "Apuntes de la 1era clase — Estadística 1",
+  "fuente": "Apuntes de la 1era clase — Estadística 1 · Tema 01 (PC1)",
   "preguntasJefe": 3,
   "preguntas": [
     {
       "id": "e1-q1",
       "nivel": "reconocimiento",
-      "enunciado": "¿Qué es la POBLACIÓN en estadística?",
+      "enunciado": "¿Qué es la POBLACIÓN?",
       "opciones": [
-        "Conjunto de personas u objetos que tienen una característica de interés para la investigación",
-        "Todas las personas de un país",
-        "El grupo al que finalmente se encuesta",
-        "La lista de nombres de donde se saca la muestra"
+        "Todas las personas que viven en el país donde se está haciendo la investigación estadística",
+        "Conjunto de personas u objetos con una característica de interés para el estudio",
+        "La lista con los nombres y apellidos de donde después se saca la muestra",
+        "El grupo al que finalmente se le aplica la encuesta y se le hacen las preguntas"
       ],
-      "correcta": 0,
-      "explicacion": "Ojo: no siempre son personas. Pueden ser panetones, billetes o carpetas. La clave es la característica de interés que se quiere estudiar."
+      "correcta": 1,
+      "explicacion": "Ojo con lo de «personas u OBJETOS»: un conjunto de botellas, de panetones o de laptops también es población. Y empieza con «Conjunto de», ese es el truco para reconocerla en el examen."
     },
     {
       "id": "e1-q2",
       "nivel": "reconocimiento",
-      "enunciado": "Población FINITA o INFINITA:\n\n«Conjunto de personas que entran y salen de la universidad en un día»",
+      "enunciado": "«Conjunto de personas que entran y salen de la universidad en un día.»\n\n¿Por qué esa población es INFINITA?",
       "opciones": [
-        "Finita: se puede contar exactamente",
-        "Infinita: no se puede conocer con exactitud su número de elementos",
-        "No es una población",
-        "Depende del día"
+        "Porque no se puede conocer con exactitud cuántos elementos tiene",
+        "Porque las personas nunca dejan de entrar y salir, eso no tiene fin",
+        "Porque son más de mil personas, y de mil para arriba es infinita",
+        "Porque entran y salen, así que una misma persona se cuenta dos veces"
       ],
-      "correcta": 1,
-      "explicacion": "Infinita. Y ojo con el dato curioso: infinita NO significa que sean infinitos elementos, sino que no se puede conocer su número con exactitud."
+      "correcta": 0,
+      "explicacion": "«Infinita» no quiere decir que los elementos no se acaben nunca: quiere decir que no puedes contarlos con exactitud. Finita es lo contrario, como las carpetas del aula A101 o las botellas de tu refri."
     },
     {
       "id": "e1-q3",
-      "nivel": "reconocimiento",
-      "enunciado": "¿Qué es la MUESTRA?",
+      "nivel": "comprension",
+      "enunciado": "Para verificar la calidad de los panetones hay que probarlos.\n\n¿Por qué acá la muestra es la única salida?",
       "opciones": [
-        "El proceso para recoger la información",
-        "La lista completa de la población",
-        "Subconjunto al que recurrimos cuando no se puede estudiar a toda la población",
-        "Un tipo de encuesta"
+        "Porque hacer un censo de todos los panetones producidos saldría demasiado caro para la fábrica",
+        "Porque la opinión sobre el sabor de hoy no es la misma que la de mañana",
+        "Porque la cantidad de panetones que se produce al año es una población infinita",
+        "Porque probarlos destruye el panetón: si los pruebas todos, no queda nada que vender"
       ],
-      "correcta": 2,
-      "explicacion": "Es un SUBCONJUNTO. El proceso para obtenerla se llama muestreo: la muestra es el resultado del muestreo."
+      "correcta": 3,
+      "explicacion": "Son cuatro las razones para usar muestra: alto costo, tiempo de validez del dato, población infinita y destrucción de elementos. Las tres primeras son incómodas; la cuarta hace el censo imposible."
     },
     {
       "id": "e1-q4",
       "nivel": "comprension",
-      "enunciado": "Se quiere verificar la calidad de los panetones probando su sabor.\n\n¿Por qué acá es obligatorio usar una muestra y no un censo?",
+      "enunciado": "Muestra ALEATORIA (al azar) y muestra DIRIGIDA (por conveniencia).\n\n¿Cuál conviene más?",
       "opciones": [
-        "Por el alto costo",
-        "Porque la opinión de hoy es distinta a la de mañana",
-        "Porque la población es infinita",
-        "Por la destrucción de los elementos: si los pruebas todos, no queda nada que vender"
+        "La aleatoria siempre, porque es la única que da resultados que valen para hacer ciencia seria",
+        "La dirigida siempre, porque uno elige a los que de verdad saben del tema estudiado",
+        "Depende del caso: las dos sirven, pero la aleatoria es la menos sesgada y permite inferir",
+        "Da igual cuál se use: las dos llevan exactamente al mismo resultado al final"
       ],
-      "correcta": 3,
-      "explicacion": "Las cuatro razones para usar muestra son: alto costo, tiempo de validez del dato, población infinita y destrucción de elementos. Acá manda la última."
+      "correcta": 2,
+      "explicacion": "Para los turrones de Doña Pepa conviene el azar; para buscar la cura de una enfermedad conviene dirigirla a los científicos que estudiaron el COVID. Las dos sirven, pero solo la aleatoria permite inferencia."
     },
     {
       "id": "e1-q5",
       "nivel": "comprension",
-      "enunciado": "«Se desea recolectar información sobre la satisfacción de los trabajadores de la empresa Coca Cola.»\n\n¿Cuál es la unidad elemental?",
+      "enunciado": "En la población hay 500 adultos y 80 niños.\n\n¿Cómo sería una muestra representativa?",
       "opciones": [
-        "La empresa Coca Cola",
-        "El conjunto de trabajadores de Coca Cola",
-        "Un trabajador de la empresa Coca Cola",
-        "El jefe de recursos humanos"
+        "Con más niños que adultos, para que los niños no queden sin voz",
+        "Con más adultos que niños, respetando la proporción de la población",
+        "Con la misma cantidad de adultos que de niños, para que quede pareja",
+        "Cualquiera sirve, siempre y cuando se haya elegido al azar puro"
       ],
-      "correcta": 2,
-      "explicacion": "Truco: la unidad elemental es el SINGULAR de la población. Población = conjunto de trabajadores de Coca Cola → unidad elemental = un trabajador."
+      "correcta": 1,
+      "explicacion": "Representativa quiere decir que la muestra tiene las características importantes de la población, y la proporción es una de ellas. Si en la población mandan los adultos, en la muestra también."
     },
     {
       "id": "e1-q6",
       "nivel": "comprension",
-      "enunciado": "«Se desea recolectar información sobre las laptops que usan los alumnos de la universidad.»\n\n¿Cuál es la unidad elemental y cuál la unidad informante?",
+      "enunciado": "«Se quiere información sobre las laptops que usan los alumnos.»\n\n¿Cuál es la unidad elemental y cuál la informante?",
       "opciones": [
-        "Elemental: una laptop · Informante: el alumno dueño de la laptop",
-        "Elemental: un alumno · Informante: la laptop",
-        "Las dos son el alumno",
-        "Las dos son la laptop"
+        "Elemental: una laptop. Informante: el alumno que la usa",
+        "Elemental: un alumno. Informante: la laptop que él usa",
+        "Las dos son el alumno, porque es él quien responde todo",
+        "Las dos son la laptop, porque es ella la que se estudia"
       ],
       "correcta": 0,
-      "explicacion": "Se estudian las laptops, así que la unidad elemental es una laptop. Pero la laptop no habla: quien brinda la información es el alumno."
+      "explicacion": "La unidad elemental es el singular de la población, y acá la población es un conjunto de LAPTOPS, no de alumnos. El alumno solo da la información: es la unidad informante."
     },
     {
       "id": "e1-q7",
       "nivel": "comprension",
-      "enunciado": "¿Qué es el MARCO MUESTRAL?",
+      "enunciado": "El marco muestral de un estudio tiene 150 nombres.\n\n¿Qué significa eso?",
       "opciones": [
-        "Es lo mismo que la muestra",
-        "El procedimiento para elegir la muestra",
-        "El total de la población, siempre",
-        "Una lista de unidades elementales disponibles, de donde se escoge la muestra"
+        "Que la muestra del estudio va a ser exactamente de esas 150 personas",
+        "Que la población completa del estudio tiene 150 elementos, ni uno más ni uno menos",
+        "Que ya se eligió a 150 personas al azar y con eso el muestreo terminó",
+        "Que hay 150 unidades disponibles para elegir; la muestra sale de ahí y es menor"
       ],
       "correcta": 3,
-      "explicacion": "El marco muestral NO es la muestra: es la lista de donde se saca. En poblaciones finitas suele coincidir con la población; en infinitas solo se enlista a quienes están disponibles."
+      "explicacion": "El marco muestral NO es la muestra: es la lista de donde se saca. Y tampoco es siempre la población: cuando la población es infinita se enlista nada más a quienes están disponibles."
     },
     {
       "id": "e1-q8",
       "nivel": "aplicacion",
-      "enunciado": "Comente: «Si una muestra es aleatoria, entonces SIEMPRE será representativa.»",
+      "enunciado": "«Se quiere información sobre las familias de Jesús María.»\n\n¿Cuál es la unidad elemental y cuál la de muestra?",
       "opciones": [
-        "Falso: el azar reduce el sesgo, pero nunca hay certeza de que la muestra sea representativa",
-        "Verdadero: el azar garantiza la representatividad",
-        "Verdadero, siempre que la población sea finita",
-        "Falso: una muestra aleatoria nunca es representativa"
+        "Elemental: una persona del hogar. De muestra: la familia entera, porque se encuesta casa por casa",
+        "Elemental: una familia. De muestra: una persona, que al final es la que responde",
+        "Las dos son una familia: la unidad de muestra solo se separa de la elemental en conglomerados",
+        "La unidad elemental no puede ser una familia, porque siempre es una sola persona"
       ],
-      "correcta": 0,
-      "explicacion": "Puedes tener tan mala suerte que en una muestra al azar salgan todos varones. Nunca hay certeza de representatividad: solo hay fe. Y una muestra dirigida TAMPOCO está condenada a no serlo."
+      "correcta": 2,
+      "explicacion": "Dos cosas de acá: la unidad elemental SÍ puede ser un grupo, como una familia; y la unidad de muestra es igual a la elemental en el 99% de los casos. La excepción es el muestreo por conglomerados, que ves en la Clase 02."
     },
     {
       "id": "e1-q9",
       "nivel": "aplicacion",
-      "enunciado": "En la población hay 500 adultos y 80 niños.\n\n¿Cuál sería una muestra representativa?",
+      "enunciado": "PREGUNTA DE PARCIAL. Marque la alternativa correcta:",
       "opciones": [
-        "Una con más niños y pocos adultos",
-        "Cualquiera, siempre que se haya elegido al azar",
-        "Una con la misma cantidad de adultos y de niños",
-        "Una con más adultos y pocos niños, respetando la proporción de la población"
+        "Una muestra NO aleatoria PUEDE ser representativa",
+        "Una muestra aleatoria SIEMPRE es representativa",
+        "Una muestra NO aleatoria SIEMPRE es representativa",
+        "Una muestra dirigida nunca llega a ser representativa"
       ],
-      "correcta": 3,
-      "explicacion": "Representativa significa que presenta las características importantes de la población. Si la población es mayormente adulta, la muestra también debe serlo."
+      "correcta": 0,
+      "explicacion": "Nunca hay certeza de si una muestra es representativa, solo hay fe. El azar reduce el sesgo pero no garantiza nada: te puede tocar tan mala suerte que salgan todos varones. Y una dirigida bien hecha puede salir representativa."
     },
     {
       "id": "e1-q10",
       "nivel": "aplicacion",
-      "enunciado": "PREGUNTA OBJETIVA (parcial). Marque la alternativa correcta:",
+      "enunciado": "Un supermercado con 4 000 clientes con tarjeta encuestará a 200, sacados de su padrón de socios.\n\n¿Cuál es la MUESTRA?",
       "opciones": [
-        "Una muestra NO aleatoria SIEMPRE es representativa",
-        "Una muestra aleatoria SIEMPRE es representativa",
-        "Una muestra NO aleatoria PUEDE ser representativa",
-        "Una muestra dirigida nunca es representativa"
+        "Conjunto de los 4 000 clientes con tarjeta",
+        "Subconjunto de 200 clientes con tarjeta del supermercado",
+        "El padrón de socios, con sus 4 000 nombres",
+        "Un cliente con tarjeta del supermercado, que es quien responde"
       ],
-      "correcta": 2,
-      "explicacion": "La única que sobrevive es «puede». Ni el azar garantiza representatividad, ni la muestra dirigida la tiene prohibida: las palabras SIEMPRE y NUNCA son la trampa."
+      "correcta": 1,
+      "explicacion": "La recetita: la población empieza con «Conjunto de» (los 4 000), la muestra con «Subconjunto de N°» (los 200), el marco muestral es el padrón y la unidad elemental es el singular de la población (un cliente)."
     }
   ]
 }

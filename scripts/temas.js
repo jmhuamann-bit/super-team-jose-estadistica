@@ -26,11 +26,20 @@ export const TEMAS = {
      ========================================================= */
   puerto: {
     nombre: "Puerto",
-    cielo: [[0, "#1b2b52"], [0.45, "#3f5f8f"], [0.75, "#c98a5e"], [1, "#f2c078"]],
+    cielo: [[0, "#1b2b52"], [0.45, "#3f5f8f"], [0.75, "#c98a5e"], [0.79, "#2a3346"], [1, "#101826"]],
     suelo: { cara: "#5d6b78", borde: "#8fa3b0", tierra: "#3b4650", plataforma: "#c96a3c", plataformaBorde: "#e89a63" },
     acento: "#38bdf8",
-    bichos: ["gaviota", "ancla", "contenedor"],
-    nombresBichos: ["Gaviota Encuestadora", "Ancla Terca", "Contenedor Sesgado"],
+    bichos: ["gaviota", "contenedor", "megafono", "ancla", "boya", "chaleco", "tablilla"],
+    nombresBichos: [
+      "La Gaviota que Cree que la Población es Solo Gente",
+      "El Contenedor que Cree que Infinito Quiere Decir Sin Fin",
+      "El Megáfono que Quiere Preguntarle a Todos",
+      "El Ancla que Encuesta Siempre en el Mismo Sitio",
+      "La Boya que Mira un Punto y Cree que Vio el Mar",
+      "El Chaleco que Confunde a Quien Estudia con Quien Responde",
+      "La Tablilla que Cree que la Lista es la Muestra",
+    ],
+    andares: ["vuela", "guardia", "patrulla", "guardia", "salta", "patrulla", "veloz"],
     jefe: "pulpo",
     nombreJefe: "El Pulpo del Censo",
 

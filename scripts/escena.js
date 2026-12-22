@@ -157,8 +157,13 @@ export function animarPortada(lienzo) {
    ============================================================== */
 const FICHAS = [
   { sprite: "jose_quieto", nombre: "José", texto: "Tú. Corre, salta y responde." },
-  { sprite: "gaviota", nombre: "Gaviota Encuestadora", texto: "Quiere encuestar a toda la población, uno por uno." },
-  { sprite: "contenedor", nombre: "Contenedor Sesgado", texto: "Elige siempre la muestra que más le conviene." },
+  { sprite: "gaviota", nombre: "La Gaviota que Cree que la Población es Solo Gente", texto: "Se olvida del «u objetos»: un conjunto de botellas o de laptops también es población." },
+  { sprite: "contenedor", nombre: "El Contenedor que Cree que Infinito Quiere Decir Sin Fin", texto: "Infinita no es que no se acaben: es que no puedes contarlos con exactitud." },
+  { sprite: "megafono", nombre: "El Megáfono que Quiere Preguntarle a Todos", texto: "Si pruebas todos los panetones no queda ninguno que vender. A veces la muestra es la única salida." },
+  { sprite: "ancla", nombre: "El Ancla que Encuesta Siempre en el Mismo Sitio", texto: "Clavada en la puerta de su casa. Eso es muestra dirigida, y puede salir sesgada." },
+  { sprite: "boya", nombre: "La Boya que Mira un Punto y Cree que Vio el Mar", texto: "Representativa es tener las características importantes de la población, proporciones incluidas." },
+  { sprite: "chaleco", nombre: "El Chaleco que Confunde a Quien Estudia con Quien Responde", texto: "Si la población es un conjunto de laptops, la unidad elemental es una laptop y el alumno solo informa." },
+  { sprite: "tablilla", nombre: "La Tablilla que Cree que la Lista es la Muestra", texto: "El marco muestral es la lista de donde se saca la muestra. No es la muestra ni es siempre la población." },
   { sprite: "pulpo", nombre: "El Pulpo del Censo", texto: "Jefe del puerto: insiste en censar hasta el último panetón." },
   { sprite: "paloma", nombre: "Paloma Presumida", texto: "Confunde estratos con conglomerados." },
   { sprite: "combi", nombre: "La Combi Polietápica", texto: "Jefa del malecón: cambia de ruta en cada etapa." },
