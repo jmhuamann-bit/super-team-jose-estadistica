@@ -3271,6 +3271,70 @@ const P_CHALECO = { k: "#20240e", o: "#b4d62e", p: "#7a9418", s: "#3c4a20" };
 /* ---------------------------------------------------------------
    REGISTRO Y COCINADO
    --------------------------------------------------------------- */
+
+const P_COLADOR = { k: "#042a28", b: "#17d1c0", a: "#5ce8d6", d: "#07554f" };
+const COLADOR = [    // el muestreo es el proceso; la muestra, lo que queda (14 × 12)
+  "..............",
+  ".kkkkkkkkkkkk.",
+  "kaaaaaaaaaaaak",
+  "kaaaaaaaaaaaak",
+  ".kbbbbbbbbbbaa",
+  ".kbdbdbdbdbbaa",
+  ".kbbbbbbbbbbkk",
+  "..kbdbdbdbbk..",
+  "..kbbbbbbbbk..",
+  "...kbbbbbbk...",
+  "....kkkkkk....",
+  "..............",
+];
+
+const P_PECOSA = { k: "#1b0b2e", b: "#8c25f4", l: "#f2e9ff" };
+const PECOSA = [    // las cinco pecas del truco PECAS (14 × 12)
+  "...kkkkkkkk...",
+  "..kbbbbbbbbk..",
+  "..kbbbbbbbbk..",
+  ".kbbbbbbbbbbk.",
+  ".kbbkkbbkkbbk.",
+  ".kbbkkbbkkbbk.",
+  ".kblbbblbblbk.",
+  ".kbbblbbblbbk.",
+  ".kbbbkkkkbbbk.",
+  "..kbbbbbbbbk..",
+  "..kbbbbbbbbk..",
+  "...kkkkkkkk...",
+];
+
+const P_CAPAS = { k: "#2e0a28", b: "#d925c4", a: "#ffb8f2", d: "#4d0f42" };
+const CAPAS = [    // el estrato: adentro iguales, afuera diferentes (14 × 12)
+  "..kkkkkkkkkk..",
+  ".kbbbbbbbbbbk.",
+  ".kbbbbbbbbbbk.",
+  "kddddddddddddk",
+  "kaaaaaaaaaaaak",
+  "kaaaaaaaaaaaak",
+  "kddddddddddddk",
+  ".kbbbbbbbbbbk.",
+  ".kbbbbbbbbbbk.",
+  ".kbbbbbbbbbbk.",
+  "..kddddddddk..",
+  "...kkkkkkkk...",
+];
+
+const P_CHISMOSA = { k: "#070f2e", b: "#2b4fd8", a: "#9fb4ff", d: "#0a1f6b" };
+const CHISMOSA = [    // la unidad informante, la que contesta por la manzana (14 × 12)
+  ".kkkkkkkkkkkk.",
+  "kbbbbbbbbbbbbk",
+  "kbddddbbaaddbk",
+  "kbdaaabbaaddbk",
+  "kbdaaabbaaddbk",
+  "kbddddbbaaddbk",
+  "kbaaaabbaaddbk",
+  "kbaaaabbaaddbk",
+  "kbaaaabbddddbk",
+  "kbaaaabbddddbk",
+  "kbbbbbbbbbbbbk",
+  "kbbbbbbbbbbbbk",
+];
 const DEFINICIONES = {
   jose_quieto:  [JOSE_QUIETO, P_JOSE],
   jose_paso_a:  [JOSE_PASO_A, P_JOSE],
@@ -3287,6 +3351,10 @@ const DEFINICIONES = {
   paloma:       [PALOMA, P_PALOMA],
   cometa:       [COMETA, P_COMETA],
   cono:         [CONO, P_CONO],
+  colador:      [COLADOR, P_COLADOR],
+  pecosa:       [PECOSA, P_PECOSA],
+  capas:        [CAPAS, P_CAPAS],
+  chismosa:     [CHISMOSA, P_CHISMOSA],
   combi:        [COMBI, P_COMBI],
   moneda_a:     [MONEDA_A, P_OBJ],
   moneda_b:     [MONEDA_B, P_OBJ],
