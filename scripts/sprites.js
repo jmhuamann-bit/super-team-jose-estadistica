@@ -3335,6 +3335,70 @@ const CHISMOSA = [    // la unidad informante, la que contesta por la manzana (1
   "kbbbbbbbbbbbbk",
   "kbbbbbbbbbbbbk",
 ];
+
+const P_LUPA = { k: "#042a28", b: "#17d1c0", a: "#5ce8d6", d: "#07554f" };
+const LUPA = [    // la variable está dentro de la pregunta de investigación (14 × 12)
+  "...kbbbbbk....",
+  "..kbaaaaabk...",
+  ".kbakkkaaabk..",
+  ".kbaaaakaabk..",
+  ".kbaakkaaabk..",
+  ".kbaaaaaaabk..",
+  ".kbaakaaaabk..",
+  "..kbaaaaabkkk.",
+  "...kbbbbbddddk",
+  "....kkkkkddddk",
+  "........kddddk",
+  "........kddddk",
+];
+
+const P_CUADRO = { k: "#2e0a28", b: "#d925c4", a: "#ffb8f2", d: "#4d0f42" };
+const CUADRO = [    // naturaleza y escala, con la fila del medio mal llenada (14 × 12)
+  ".kkkkkkkkkkkk.",
+  "kbbbbbbbbbbbbk",
+  "kbaaadaaaaaabk",
+  "kbaaadaaaaaabk",
+  "kbddddddddddbk",
+  "kbbbbdbbbbbbbk",
+  "kbbbbdbbbbbbbk",
+  "kbddddddddddbk",
+  "kbaaadaaaaaabk",
+  "kbaaadaaaaaabk",
+  "kbbbbbbbbbbbbk",
+  ".kkkkkkkkkkkk.",
+];
+
+const P_GASEOSA = { k: "#1b0b2e", b: "#8c25f4", a: "#c89bff", d: "#3d0a6b" };
+const GASEOSA = [    // parece continua, pero solo hay unos pocos tamaños fijos (14 × 12)
+  "....kddddk....",
+  "....kddddk....",
+  "....kbbbbk....",
+  "....kbbbbk....",
+  "..kkbbbbbbkk..",
+  ".kbbbbbbbbbbk.",
+  ".kbbbbbbbbbbk.",
+  ".kaaaaaaaaaak.",
+  ".kaddaddaddak.",
+  ".kaaaaaaaaaak.",
+  ".kbbbbbbbbbbk.",
+  ".kbbbbbbbbbbk.",
+];
+
+const P_CARNET = { k: "#070f2e", b: "#2b4fd8", a: "#6f8aff", d: "#0a1f6b" };
+const CARNET = [    // el número del DNI no mide nada: solo nombra (14 × 12)
+  ".kkkkkkkkkkkk.",
+  "kbbbbbbbbbbbbk",
+  "kbaaaabbbbbbbk",
+  "kbaddabaaaaabk",
+  "kbaddabbbbbbbk",
+  "kbaaaabaaaaabk",
+  "kbaaaabbbbbbbk",
+  "kbbbbbbaaaabbk",
+  "kbddddbbbbbbbk",
+  "kbddddbbbbbbbk",
+  "kbbbbbbbbbbbbk",
+  ".kkkkkkkkkkkk.",
+];
 const DEFINICIONES = {
   jose_quieto:  [JOSE_QUIETO, P_JOSE],
   jose_paso_a:  [JOSE_PASO_A, P_JOSE],
@@ -3351,6 +3415,10 @@ const DEFINICIONES = {
   paloma:       [PALOMA, P_PALOMA],
   cometa:       [COMETA, P_COMETA],
   cono:         [CONO, P_CONO],
+  lupa:         [LUPA, P_LUPA],
+  cuadro:       [CUADRO, P_CUADRO],
+  gaseosa:      [GASEOSA, P_GASEOSA],
+  carnet:       [CARNET, P_CARNET],
   colador:      [COLADOR, P_COLADOR],
   pecosa:       [PECOSA, P_PECOSA],
   capas:        [CAPAS, P_CAPAS],
