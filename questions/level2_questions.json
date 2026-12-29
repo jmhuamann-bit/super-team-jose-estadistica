@@ -48,10 +48,10 @@
       "nivel": "comprension",
       "enunciado": "PREGUNTA DE PARCIAL. Marque la alternativa correcta:",
       "opciones": [
-        "Una muestra aleatoria SIEMPRE es representativa de la población",
-        "Una muestra NO aleatoria PUEDE ser representativa de la población",
-        "Una muestra NO aleatoria SIEMPRE es representativa de la población",
-        "Una muestra dirigida NUNCA llega a ser representativa de la población"
+        "Una muestra aleatoria siempre es representativa de la población",
+        "Una muestra no aleatoria puede ser representativa de la población",
+        "Una muestra no aleatoria siempre es representativa de la población",
+        "Una muestra dirigida nunca llega a ser representativa de la población"
       ],
       "correcta": 1,
       "explicacion": "Sacar al azar hace probable que salga representativa, pero no lo garantiza: te puede tocar una muestra rara. Y al revés, una muestra dirigida puede quedar bien armada y representar a la población. Por eso la única que se sostiene es la del «puede»: «siempre» y «nunca» se caen con un solo contraejemplo."
@@ -87,8 +87,8 @@
       "nivel": "comprension",
       "enunciado": "La edad promedio de la muestra no coincide con la de la población porque la muestra elegida no fue del todo representativa.\n\n¿Qué tipo de error es?",
       "opciones": [
-        "Error NO muestral: se equivocaron al hacer el cálculo",
-        "Error MUESTRAL: la culpa es de la propia muestra",
+        "Error no muestral: se equivocaron al hacer el cálculo",
+        "Error muestral: la culpa es de la propia muestra",
         "No es un error, es algo de lo más normal",
         "Error de medición al preguntarle la edad a la gente"
       ],

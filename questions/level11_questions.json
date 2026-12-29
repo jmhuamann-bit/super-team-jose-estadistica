@@ -10,7 +10,7 @@
       "enunciado": "En una galería preguntan cuál es el color más pedido de la temporada: rojo 100 · azul 200 · verde 50 · amarillo 600.\n\n¿Se puede sacar la moda de eso?",
       "opciones": [
         "No: el color no es un número, no hay nada que promediar",
-        "Sí, la moda es AMARILLO. La moda va con cualquier variable, cuantitativa o cualitativa",
+        "Sí, la moda es amarillo. La moda va con cualquier variable, cuantitativa o cualitativa",
         "Sí, la moda es 600",
         "Solo si primero le pones un número a cada color"
       ],
@@ -24,7 +24,7 @@
       "opciones": [
         "1, que es el primero en llegar a repetirse",
         "6, porque es el que más aparece al final",
-        "Es BIMODAL: 1 y 6, los dos aparecen 4 veces",
+        "Es bimodal: 1 y 6, los dos aparecen 4 veces",
         "19, el valor más alto de todos"
       ],
       "correcta": 2,
@@ -38,7 +38,7 @@
         "4, el valor más alto de la variable",
         "100, que es la frecuencia que se repite",
         "2,5, que es el promedio",
-        "NO hay moda: si todas las frecuencias son iguales, ninguno se repite más que otro"
+        "No hay moda: si todas las frecuencias son iguales, ninguno se repite más que otro"
       ],
       "correcta": 3,
       "explicacion": "Una distribución puede tener una moda, varias o ninguna. Acá los cuatro valores empatan, así que no hay ninguno «más usual». Distinto es el caso de más de 3 modas, al que se le dice MULTIMODAL."
@@ -62,7 +62,7 @@
       "enunciado": "En la fórmula Mo = LIk + [d1 / (d1 + d2)] · TIC:\n\n¿qué son d1 y d2?",
       "opciones": [
         "d1 es el límite inferior del intervalo y d2 el superior",
-        "d1 = fi mayor − fi ANTERIOR, y d2 = fi mayor − fi POSTERIOR",
+        "d1 = fi mayor − fi anterior, y d2 = fi mayor − fi posterior",
         "d1 y d2 son las frecuencias acumuladas de los intervalos vecinos",
         "d1 es n/2 y d2 es el tamaño del intervalo"
       ],
@@ -76,7 +76,7 @@
       "opciones": [
         "Una sola: la del primer intervalo que llega a 400",
         "Ninguna, porque hay un empate",
-        "DOS: el 400 se repite en dos intervalos que no están seguidos",
+        "Dos: el 400 se repite en dos intervalos que no están seguidos",
         "Cinco, una por cada intervalo"
       ],
       "correcta": 2,
@@ -129,7 +129,7 @@
         "La mediana usa de modo directo todos los datos para determinar su valor",
         "La media no se ve afectada por los valores atípicos",
         "Toda distribución tiene una moda, y tiene solo una",
-        "La moda sirve con variables cualitativas, y la mediana trabaja con la POSICIÓN, así que los atípicos no la mueven"
+        "La moda sirve con variables cualitativas, y la mediana trabaja con la posición, así que los atípicos no la mueven"
       ],
       "correcta": 3,
       "explicacion": "Las tres propiedades de un tirón: la moda es la única que va con cualitativas; la mediana no usa todos los datos sino su posición, y por eso los atípicos no la tocan; y la media sí se contagia de ellos, que es justo cuando deja de ser representativa."

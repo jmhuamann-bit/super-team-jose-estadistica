@@ -22,7 +22,7 @@
       "nivel": "reconocimiento",
       "enunciado": "Quieres graficar el GRADO ACADÉMICO de unas madres de familia (primaria, secundaria, universidad), que es una variable cualitativa JERÁRQUICA.\n\n¿Puedes usar un gráfico circular?",
       "opciones": [
-        "No: el circular sirve solo para NOMINALES; para una jerárquica va el gráfico de barras",
+        "No: el circular sirve solo para nominales; para una jerárquica va el gráfico de barras",
         "Sí, el circular sirve para cualquier cualitativa",
         "Sí, pero solo si son menos de cuatro categorías",
         "No, porque las cualitativas no se grafican"
@@ -77,7 +77,7 @@
         "Verdadero: la variable siempre va abajo",
         "Verdadero, salvo en el gráfico circular",
         "Falso, pero solo si la variable es nominal",
-        "FALSO: los ejes se pueden intercambiar, y conviene hacerlo cuando los nombres de las categorías son muy largos"
+        "Falso: los ejes se pueden intercambiar, y conviene hacerlo cuando los nombres de las categorías son muy largos"
       ],
       "correcta": 3,
       "explicacion": "Se pueden intercambiar los ejes sin problema. De hecho es lo recomendable cuando cada categoría tiene un nombre largo: puesta en horizontal, la etiqueta se lee cómoda y no hay que voltear la cabeza."
@@ -116,7 +116,7 @@
         "Un solo circular, partido por la mitad",
         "Un solo circular con doble anillo",
         "No se puede comparar de ninguna forma",
-        "DOS gráficos circulares distintos, uno por grupo; con barras, en cambio, basta UN solo gráfico"
+        "Dos gráficos circulares distintos, uno por grupo; con barras, en cambio, basta un solo gráfico"
       ],
       "correcta": 3,
       "explicacion": "Esa es la gran ventaja del gráfico de barras para comparar: en un mismo plano pones la barra de un grupo junto a la del otro, agregas leyenda y las pintas distinto. El circular no admite dos grupos a la vez, así que necesitas un gráfico por grupo."
@@ -126,7 +126,7 @@
       "nivel": "aplicacion",
       "enunciado": "JEFE 3/3 — Terminaste el gráfico y toca redactar conclusiones. Una categoría se llevó el 60 % de las respuestas.\n\n¿Cómo se redacta correctamente?",
       "opciones": [
-        "«La MAYORÍA…», porque pasa del 50 %",
+        "«La mayoría…», porque pasa del 50 %",
         "«La mayor parte…», porque nunca se usa «la mayoría»",
         "«La menor parte…», porque no llega al 100 %",
         "«Raramente…», porque es solo una categoría de varias"

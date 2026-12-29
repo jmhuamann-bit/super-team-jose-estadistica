@@ -11,7 +11,7 @@
       "opciones": [
         "En que se dibuja con líneas en vez de barras",
         "En que usa frecuencias acumuladas",
-        "En que las barras van JUNTAS, pegaditas, sin espacio entre ellas",
+        "En que las barras van juntas, pegaditas, sin espacio entre ellas",
         "En que no lleva título"
       ],
       "correcta": 2,
@@ -22,7 +22,7 @@
       "nivel": "reconocimiento",
       "enunciado": "EL POLÍGONO DE FRECUENCIAS.\n\n¿Qué va en el eje horizontal?",
       "opciones": [
-        "Las MARCAS DE CLASE (los puntos medios de cada intervalo)",
+        "Las marcas de clase (los puntos medios de cada intervalo)",
         "Los intervalos de clase, igual que en el histograma",
         "Las frecuencias acumuladas",
         "El tamaño de la muestra"
@@ -38,7 +38,7 @@
         "El histograma",
         "El polígono de frecuencias",
         "Los tres usan acumuladas",
-        "La OJIVA"
+        "La ojiva"
       ],
       "correcta": 3,
       "explicacion": "El histograma y el polígono trabajan con las simples (fi, fri, pi); la ojiva es la que va con las acumuladas (Fi, Fri, Pi). Por eso, si solo vas a dibujar una ojiva, te ahorras calcular las columnas simples, y al revés."
@@ -49,7 +49,7 @@
       "enunciado": "En el eje vertical se aconseja poner el PORCENTAJE y no el número de clientes.\n\n¿Por qué?",
       "opciones": [
         "Porque el número no cabe en el eje",
-        "Porque permite COMPARAR con otros estudios que tengan un tamaño de muestra distinto",
+        "Porque permite comparar con otros estudios que tengan un tamaño de muestra distinto",
         "Porque el porcentaje siempre da números redondos",
         "Porque el número de clientes solo sirve para la ojiva"
       ],
@@ -64,7 +64,7 @@
         "Sí, el polígono siempre cierra",
         "Sí, pero solo por el lado izquierdo",
         "No se puede dibujar el polígono con esa tabla",
-        "NO: sin límite en un extremo no hay dónde apoyarlo, así que queda abierto por ese lado"
+        "No: sin límite en un extremo no hay dónde apoyarlo, así que queda abierto por ese lado"
       ],
       "correcta": 3,
       "explicacion": "El polígono cierra apoyándose en el intervalo vacío que va antes del primero y después del último. Si un extremo no tiene límite, ese apoyo no existe y el gráfico queda abierto. Ojo: esto solo aparece si te REGALAN la tabla, porque construyéndola con Sturges o tallo y hoja siempre hay límites."
@@ -74,7 +74,7 @@
       "nivel": "comprension",
       "enunciado": "DATO ORO. Tienes que comparar la talla de mujeres y varones en un mismo gráfico.\n\n¿Cuál conviene usar?",
       "opciones": [
-        "El POLÍGONO de frecuencias: son líneas y se ven las dos a la vez",
+        "El polígono de frecuencias: son líneas y se ven las dos a la vez",
         "El histograma, porque las barras se distinguen mejor",
         "La ojiva, porque acumula",
         "Dos gráficos circulares"
@@ -101,7 +101,7 @@
       "enunciado": "JEFE 1/3 — LA MODA EN CONTINUOS. En tu gráfico hay DOS intervalos CONSECUTIVOS con la misma frecuencia, la más alta de todas.\n\n¿Cuántas modas hay?",
       "opciones": [
         "Dos: es bimodal",
-        "UNA sola: al ser consecutivos forman un solo bloque, no dos picos separados",
+        "Una sola: al ser consecutivos forman un solo bloque, no dos picos separados",
         "Ninguna: es amodal",
         "Tres, contando el punto medio entre los dos"
       ],
@@ -116,7 +116,7 @@
         "Del primer y último punto del eje, tal cual se ven",
         "De la altura máxima del gráfico",
         "No se puede saber con un polígono",
-        "De los LÍMITES de los intervalos, no de las marcas de clase que ves en el eje"
+        "De los límites de los intervalos, no de las marcas de clase que ves en el eje"
       ],
       "correcta": 3,
       "explicacion": "Esta es la trampa. En el eje del polígono están las marcas de clase, que son puntos medios: si lees ahí, te quedas corto por los dos lados. El rango real va del límite inferior del primer intervalo al límite superior del último. En el histograma sí basta con observar, porque ahí están los intervalos completos."

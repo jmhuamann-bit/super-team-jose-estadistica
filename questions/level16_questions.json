@@ -10,7 +10,7 @@
       "enunciado": "El precio del limón fue 7,2 soles en 2018 y 7,2 soles en 2019.\n\n¿Cuánto vale el índice de crecimiento y qué significa?",
       "opciones": [
         "Vale 0, porque no hubo cambio",
-        "Vale 1: el índice es 7,2 / 7,2, y un índice IGUAL A 1 quiere decir que la variable se mantuvo CONSTANTE",
+        "Vale 1: el índice es 7,2 / 7,2, y un índice igual A 1 quiere decir que la variable se mantuvo constante",
         "Vale 7,2, que es el precio que se repitió",
         "Vale 100%, porque se mantuvo el precio completo"
       ],
@@ -37,7 +37,7 @@
       "opciones": [
         "No, porque en un gráfico de series de tiempo ningún eje admite negativos",
         "Sí, pero hay que voltear los ejes",
-        "SÍ: el eje Y sí puede tener valores negativos (temperatura, inflación, tasa de crecimiento). El que NUNCA puede ser negativo es el eje X, que es el del tiempo",
+        "Sí: el eje Y sí puede tener valores negativos (temperatura, inflación, tasa de crecimiento). El que nunca puede ser negativo es el eje X, que es el del tiempo",
         "No, hay que sumarle una constante a todos los datos"
       ],
       "correcta": 2,
@@ -63,7 +63,7 @@
       "opciones": [
         "Sí, es el promedio de las cuatro tasas",
         "Sí, pero hay que quitarle el año que salió 0%",
-        "NO: el crecimiento se MULTIPLICA, no se suma, porque cada año crece sobre lo que ya creció el anterior. Va media geométrica, y da 33,75%, no 50,44%",
+        "No: el crecimiento se multiplica, no se suma, porque cada año crece sobre lo que ya creció el anterior. Va media geométrica, y da 33,75%, no 50,44%",
         "No, porque hay una tasa negativa y esas no se promedian"
       ],
       "correcta": 2,
@@ -88,7 +88,7 @@
       "enunciado": "Ya tienes el índice promedio MENSUAL de una variable y te piden el índice promedio ANUAL.\n\n¿Qué haces con él?",
       "opciones": [
         "Lo multiplico por 12, porque el año tiene 12 meses",
-        "Lo elevo a la 12: el índice anual es (índice mensual)¹². El numerito que acompaña se va al EXPONENTE, porque el crecimiento es compuesto",
+        "Lo elevo a la 12: el índice anual es (índice mensual)¹². El numerito que acompaña se va al exponente, porque el crecimiento es compuesto",
         "Lo divido entre 12",
         "Le resto 1 y después lo multiplico por 12"
       ],

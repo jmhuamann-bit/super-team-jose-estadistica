@@ -10,7 +10,7 @@
       "enunciado": "Te dan una tabla con intervalos: [0 − 10⟩ con 8 datos, [10 − 20⟩ con 15, [20 − 30⟩ con 6.\n\n¿Puedes armar el diagrama de caja y bigotes con eso?",
       "opciones": [
         "Sí, usando la marca de clase de cada intervalo",
-        "NO: el diagrama necesita la IDENTIDAD INDIVIDUAL de cada dato, así que va con datos NO agrupados. Con intervalos nunca",
+        "No: el diagrama necesita la identidad individual de cada dato, así que va con datos no agrupados. Con intervalos nunca",
         "Sí, pero solo si los intervalos son de igual amplitud",
         "Sí, porque los cuartiles se pueden calcular igual"
       ],
@@ -24,7 +24,7 @@
       "opciones": [
         "La caja es el rango total y cada bigote la mitad de los datos",
         "La caja es el 25% central y cada bigote el 50%",
-        "La caja es el RIQ, o sea el 50% CENTRAL de los datos, y cada bigote guarda el 25% sin importar su largo (salvo que haya atípicos de ese lado)",
+        "La caja es el RIQ, o sea el 50% central de los datos, y cada bigote guarda el 25% sin importar su largo (salvo que haya atípicos de ese lado)",
         "La altura de la caja indica cuántos datos hay"
       ],
       "correcta": 2,
@@ -38,7 +38,7 @@
         "Sí: la mediana siempre va en el centro exacto de la caja",
         "Sí, porque la mediana tiene que estar a la misma distancia de Q1 y Q3",
         "No se puede saber sin ver los bigotes",
-        "NO está mal: el Q2 NO tiene por qué estar en el centro de la caja. Que esté corrida hacia Q1 es justamente una pista de asimetría"
+        "No está mal: el Q2 no tiene por qué estar en el centro de la caja. Que esté corrida hacia Q1 es justamente una pista de asimetría"
       ],
       "correcta": 3,
       "explicacion": "Entre Q1 y Q2 hay 25% de los datos y entre Q2 y Q3 otro 25%, pero esos dos pedazos no miden lo mismo en el eje. Si la mediana está pegada a Q1, del lado derecho los datos están más desparramados."
@@ -62,7 +62,7 @@
       "enunciado": "Mismos gastos: 10 · 14 · 16 · 20 · 22 · 25 · 28 · 30 · 34 · 38 · 90, con LRI = −11 y LRS = 61.\n\n¿Hasta dónde llega cada bigote y quién es atípico?",
       "opciones": [
         "De −11 a 61, que son los límites, y el 90 es atípico alto",
-        "El bigote izquierdo llega a 10 y el derecho a 38, que es el último dato que no pasa el límite. El 90 queda fuera: es atípico ALTO",
+        "El bigote izquierdo llega a 10 y el derecho a 38, que es el último dato que no pasa el límite. El 90 queda fuera: es atípico alto",
         "De 10 a 90, porque el bigote siempre va del mínimo al máximo",
         "El izquierdo a 10 y el derecho a 61; no hay atípicos porque 90 está dentro de la caja"
       ],
@@ -87,7 +87,7 @@
       "nivel": "comprension",
       "enunciado": "Cierras el análisis de esos gastos, donde el 90 salió atípico alto.\n\n¿Con qué medida concluyes la tendencia central?",
       "opciones": [
-        "Con la MEDIANA, y además explicas por qué no usaste la media: hay un atípico que la jala hacia arriba y la deja poco representativa",
+        "Con la mediana, y además explicas por qué no usaste la media: hay un atípico que la jala hacia arriba y la deja poco representativa",
         "Con el promedio, porque siempre es la medida más completa",
         "Con la moda, que es la única que no se altera",
         "Con el promedio de los datos sin contar el 90"
@@ -100,7 +100,7 @@
       "nivel": "aplicacion",
       "enunciado": "JEFE 1/3. De una distribución te dan Q1 = 2,4 y Q3 = 6,45, y en el conjunto aparecen los datos 12,8 y 14,8.\n\nHalla los límites y di quiénes son atípicos.",
       "opciones": [
-        "LRI = −3,675 y LRS = 12,525: el RIQ es 4,05 y su 1,5 es 6,075. Tanto 12,8 como 14,8 superan el LRS, así que los DOS son atípicos altos",
+        "LRI = −3,675 y LRS = 12,525: el RIQ es 4,05 y su 1,5 es 6,075. Tanto 12,8 como 14,8 superan el LRS, así que los dos son atípicos altos",
         "LRI = −3,675 y LRS = 12,525, pero solo el 14,8 es atípico",
         "LRI = −1,65 y LRS = 10,5: los dos son atípicos altos",
         "No hay atípicos: los dos valores están dentro de los límites"
@@ -116,7 +116,7 @@
         "Asimétrica a la izquierda, porque los atípicos jalan la cola hacia abajo",
         "Simétrica: dos atípicos son muy pocos para cambiar la forma",
         "No se puede concluir nada sin conocer el promedio",
-        "Asimétrica a la DERECHA: hay valores mayores a lo usual. El bigote izquierdo sí guarda su 25%, pero el derecho guarda MENOS por los dos atípicos"
+        "Asimétrica a la derecha: hay valores mayores a lo usual. El bigote izquierdo sí guarda su 25%, pero el derecho guarda menos por los dos atípicos"
       ],
       "correcta": 3,
       "explicacion": "La presencia de atípicos de un solo lado es la justificación más usada para la asimetría. Y el 25% por bigote solo se cumple cuando no hay atípicos: los que se salieron dejan de contar dentro del bigote."
@@ -129,7 +129,7 @@
         "Todo diagrama tiene siempre sus dos bigotes y al menos un valor atípico",
         "Si la caja se dibuja más alta, significa que ese grupo tiene más datos",
         "Si el promedio queda a la derecha de la mediana, la distribución es con seguridad asimétrica a la derecha",
-        "Un diagrama puede quedarse SIN bigotes, o con uno solo, y puede no tener ningún valor atípico"
+        "Un diagrama puede quedarse sin bigotes, o con uno solo, y puede no tener ningún valor atípico"
       ],
       "correcta": 3,
       "explicacion": "La altura no dice nada y el promedio a la derecha solo indica que PUEDE SER asimetría a la derecha, y encima únicamente en unimodales. Lo del bigote faltante sí pasa: si el dato extremo coincide con el cuartil, no hay nada que estirar."

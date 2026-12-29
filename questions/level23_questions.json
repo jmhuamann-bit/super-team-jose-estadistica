@@ -48,7 +48,7 @@
       "nivel": "aplicacion",
       "enunciado": "El tiempo en una tienda tiene σ = 4 minutos. Se toma una muestra de 25 clientes, con reemplazo.\n\n¿Cuánto vale el error estándar del promedio, y qué pasaría si la muestra fuera de 100?",
       "opciones": [
-        "0,8 ahora, y con 100 bajaría a 0,4: el error cae con la RAÍZ de n, no con n",
+        "0,8 ahora, y con 100 bajaría a 0,4: el error cae con la raíz de n, no con n",
         "0,16 ahora, y con 100 bajaría a 0,04, porque la varianza se divide entre el tamaño",
         "4 en los dos casos: la desviación de la población no cambia por tomar más gente",
         "0,8 ahora, y con 100 bajaría a 0,2, porque cuadruplicar n divide el error entre cuatro"
@@ -64,7 +64,7 @@
         "No cambia: el error estándar sigue siendo σ/√n mientras la muestra sea aleatoria",
         "Sí: hay que multiplicar por √((N−n)/(N−1)), que da 0,9378, y el error baja a 0,75",
         "Sí: hay que dividir entre 200, porque la población finita reparte el error entre todos",
-        "Sí, pero al revés: con población finita el error SUBE, porque hay menos de dónde elegir"
+        "Sí, pero al revés: con población finita el error sube, porque hay menos de dónde elegir"
       ],
       "correcta": 1,
       "explicacion": "Sin reemplazo lo que sacás no vuelve, así que la población se va achicando y queda MENOS incertidumbre: el factor de corrección por población finita siempre es menor que 1 y achica el error. Con N = 200 y n = 25 da √(175/199) = 0,9378, y 0,8 × 0,9378 = 0,75."
@@ -76,7 +76,7 @@
       "opciones": [
         "En los dos se asume muestreo sin reemplazo, que es el caso general y el más seguro",
         "En I no se puede asumir nada y hay que pedir el dato; en II se asume con reemplazo",
-        "En I se asume con reemplazo y población infinita; en II, como ya dieron N, se asume SIN reemplazo",
+        "En I se asume con reemplazo y población infinita; en II, como ya dieron N, se asume sin reemplazo",
         "En I se asume población finita de 40, y en II hay que corregir siempre por los 300"
       ],
       "correcta": 2,
@@ -103,7 +103,7 @@
         "No: si la variable no es normal, la tabla Z no sirve y hay que ir caso por caso",
         "Sí, da 0,9977, que es lo que la tabla devuelve directamente para esa Z",
         "Sí, da 0,0023, pero primero hay que convertir la variable original a normal",
-        "Sí, por el TEOREMA CENTRAL DEL LÍMITE: con una muestra de 50 da 0,0023"
+        "Sí, por el teorema central del límite: con una muestra de 50 da 0,0023"
       ],
       "correcta": 3,
       "explicacion": "Esa es la gracia del TLC: aunque X sea cualquier cosa, con la muestra suficientemente grande el PROMEDIO se aproxima a una normal. El error estándar es 5/√50 = 0,7071, la Z de 32 da 2,83, y como piden «mayor», va por complemento: 1 − 0,9977."

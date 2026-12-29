@@ -25,7 +25,7 @@
         "Con las simples (fi, pi), igual que el histograma",
         "Con las marcas de clase en los dos ejes",
         "Solo con las absolutas, nunca porcentajes",
-        "Con las ACUMULADAS: el % acumulado contra los intervalos de clase"
+        "Con las acumuladas: el % acumulado contra los intervalos de clase"
       ],
       "correcta": 3,
       "explicacion": "Esa es la diferencia con el histograma y el polígono, que van sin acumular. Para dibujar rápido te basta con las columnas Mi, fi, pi y Pi."
@@ -37,7 +37,7 @@
       "opciones": [
         "Falso: baja si un intervalo tiene menos datos que el anterior",
         "Verdadero: sube en cada intervalo sin excepción",
-        "Casi: NUNCA decrece, pero se queda plana si un intervalo tiene cero datos",
+        "Casi: Nunca decrece, pero se queda plana si un intervalo tiene cero datos",
         "Depende de si la variable es discreta o continua"
       ],
       "correcta": 2,
@@ -49,7 +49,7 @@
       "enunciado": "En una ojiva, ¿dónde se ve que hay MÁS datos acumulados?",
       "opciones": [
         "Donde la curva está más plana",
-        "Donde la ojiva sube más empinada, o sea con MAYOR pendiente",
+        "Donde la ojiva sube más empinada, o sea con mayor pendiente",
         "En el punto donde llega al 100 %",
         "Siempre en el primer intervalo"
       ],
@@ -129,7 +129,7 @@
         "No, jamás: las discretas solo aceptan bastones",
         "Solo si los valores son enteros positivos",
         "No, porque las discretas no tienen marcas de clase",
-        "SÍ: agrupas la discreta en intervalos y ya tienes tu tabla y tu ojiva"
+        "Sí: agrupas la discreta en intervalos y ya tienes tu tabla y tu ojiva"
       ],
       "correcta": 3,
       "explicacion": "Una discreta se vuelve continua agrupándola en intervalos, y de ahí salen las acumuladas. Al revés no funciona: una continua perdería todo lo que hay entre valor y valor."

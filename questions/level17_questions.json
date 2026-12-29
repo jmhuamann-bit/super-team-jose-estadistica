@@ -10,7 +10,7 @@
       "enunciado": "En un salón de 30 estudiantes hay 18 mujeres y 12 hombres, y el profesor elige a uno al azar.\n\n¿Cómo se debe expresar en Esta 1 la probabilidad de que sea hombre?",
       "opciones": [
         "40%, que es la forma más clara de decirlo",
-        "0,4, porque en Esta 1 una probabilidad JAMÁS se expresa en porcentaje, siempre en decimales",
+        "0,4, porque en Esta 1 una probabilidad jamás se expresa en porcentaje, siempre en decimales",
         "12, que es el número de hombres",
         "2,5, que es 30 dividido entre 12"
       ],
@@ -37,7 +37,7 @@
       "opciones": [
         "Finito, porque entre 0 y 1 hay poquísimos números",
         "Infinito numerable, porque se pueden ir contando de a uno",
-        "Infinito NO numerable, porque los valores forman un intervalo y por eso es continuo",
+        "Infinito no numerable, porque los valores forman un intervalo y por eso es continuo",
         "No es un espacio muestral, porque no hay experimento"
       ],
       "correcta": 2,
@@ -61,7 +61,7 @@
       "nivel": "aplicacion",
       "enunciado": "Se lanza un dado, así que Ω = {1,2,3,4,5,6}. Se define el evento A = «valores mayores a 7».\n\n¿Qué se puede decir de A?",
       "opciones": [
-        "Es un evento válido y es el conjunto VACÍO: un evento puede ir desde el vacío hasta todo el espacio muestral",
+        "Es un evento válido y es el conjunto vacío: un evento puede ir desde el vacío hasta todo el espacio muestral",
         "No es un evento, porque los eventos no pueden ser vacíos",
         "Es igual a todo el espacio muestral, porque ningún valor lo cumple",
         "Es un error del enunciado: los eventos siempre tienen al menos dos elementos"
@@ -75,7 +75,7 @@
       "enunciado": "Se lanza un dado y se definen A = {1,4,6}, B = {1,3} y C = {5}. La intersección de los tres, A∩B∩C, es vacía.\n\n¿Son mutuamente excluyentes?",
       "opciones": [
         "Sí, porque la intersección de los tres salió vacía",
-        "No: hay que verificarlo DE DOS EN DOS, y A∩B = {1}, que no es vacía",
+        "No: hay que verificarlo de dos en dos, y A∩B = {1}, que no es vacía",
         "Sí, porque ninguno de los tres es el conjunto vacío",
         "No se puede saber sin conocer el espacio muestral completo"
       ],
@@ -103,7 +103,7 @@
         "Ni complementarios ni partición, porque A está vacío",
         "Partición pero no complementarios",
         "Complementarios y además partición, porque cumplen las dos condiciones",
-        "Complementarios sí, pero NO forman partición, porque una parte es vacía y la otra es todo Ω"
+        "Complementarios sí, pero no forman partición, porque una parte es vacía y la otra es todo Ω"
       ],
       "correcta": 3,
       "explicacion": "Como complementarios cumplen: son dos, no comparten nada y su unión es Ω. Pero la partición prohíbe que una parte sea vacía o sea todo el espacio muestral."

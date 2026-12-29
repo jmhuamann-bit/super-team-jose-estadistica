@@ -9,7 +9,7 @@
       "nivel": "comprension",
       "enunciado": "Hasta ahora, para hallar una probabilidad había que armar la función desde cero: listar el espacio muestral, contar los casos y repartir. Pero en estadística hay dos funciones de probabilidad súper conocidas que ya traen su fórmula hecha.\n\n¿Cuáles son, y de dónde sale el nombre «binomial»?",
       "opciones": [
-        "La BINOMIAL para variable discreta y la NORMAL para variable continua. Se llama binomial porque cada prueba tiene dos (bi-) resultados posibles: éxito y fracaso",
+        "La binomial para variable discreta y la normal para variable continua. Se llama binomial porque cada prueba tiene dos (bi-) resultados posibles: éxito y fracaso",
         "La binomial para variable continua y la normal para variable discreta; el nombre viene de que usa dos parámetros, n y π",
         "La binomial y la de Poisson, las dos para variable discreta; el nombre viene de que se calcula con dos combinatorias",
         "La normal y la uniforme; «binomial» es el nombre del gráfico, que siempre tiene dos picos"
@@ -24,7 +24,7 @@
       "opciones": [
         "Que el número de pruebas sea par, que la probabilidad sea mayor a 0,5 y que la variable sea continua",
         "Que haya al menos dos resultados, que la muestra sea grande y que los datos estén ordenados",
-        "Dos posibles resultados, que cubran todo el espacio muestral; que la probabilidad de éxito se mantenga CONSTANTE de una prueba a otra; y que las pruebas sean INDEPENDIENTES, o sea que la primera no influya en la segunda",
+        "Dos posibles resultados, que cubran todo el espacio muestral; que la probabilidad de éxito se mantenga constante de una prueba a otra; y que las pruebas sean independientes, o sea que la primera no influya en la segunda",
         "Que haya éxito y fracaso, que la probabilidad de éxito sea exactamente 0,5 y que el experimento se repita infinitas veces"
       ],
       "correcta": 2,
@@ -36,7 +36,7 @@
       "enunciado": "Se lanza un dado y defines como ÉXITO que salga un número mayor o igual a 5.\n\n¿Cuánto vale la probabilidad de éxito, y cómo va a salir el gráfico de la función de probabilidad?",
       "opciones": [
         "π = 1/6, porque el éxito es un solo resultado; y el gráfico sale simétrico",
-        "π = 2/6 ≈ 0,3333, porque «mayor o igual a 5» son DOS casos favorables, el 5 y el 6. Y como π < 0,5, el gráfico sale asimétrico a la DERECHA",
+        "π = 2/6 ≈ 0,3333, porque «mayor o igual a 5» son dos casos favorables, el 5 y el 6. Y como π < 0,5, el gráfico sale asimétrico a la derecha",
         "π = 5/6, porque el éxito es sacar 5 o más de los 6 números; y el gráfico sale asimétrico a la izquierda",
         "π = 0,5, porque en todo experimento de Bernoulli el éxito y el fracaso son igual de probables"
       ],
@@ -51,7 +51,7 @@
         "Basta con que haya éxito y fracaso; la binomial y la prueba de Bernoulli son exactamente lo mismo",
         "Que la muestra sea sin reemplazo y que se conozca el tamaño de la población; la binomial es un caso particular de la hipergeométrica",
         "Que la variable sea continua y que el gráfico sea simétrico; la Bernoulli es la versión continua de la binomial",
-        "Cuatro requisitos: número FIJO de pruebas (n), dos resultados posibles, independencia y probabilidad de éxito constante. Y la relación es que la unión de varias pruebas de Bernoulli da como resultado una distribución BINOMIAL"
+        "Cuatro requisitos: número fijo de pruebas (n), dos resultados posibles, independencia y probabilidad de éxito constante. Y la relación es que la unión de varias pruebas de Bernoulli da como resultado una distribución binomial"
       ],
       "correcta": 3,
       "explicacion": "El truco para reconocerla en el enunciado: te dan la probabilidad de éxito, O te dicen que el muestreo es CON REEMPLAZO — y el reemplazo es justamente lo que garantiza la independencia."

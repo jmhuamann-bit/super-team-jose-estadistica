@@ -24,8 +24,8 @@
       "opciones": [
         "Que la probabilidad es 0,5, porque la moneda siempre es justa",
         "Que la probabilidad es 520, que son las veces que salió cara",
-        "Que es 0,52, y que habría que experimentar MENOS veces para no desviarse",
-        "Que es 520/1 000 = 0,52, y que habría que experimentar MÁS veces, porque mientras más grande el n, más se acerca a la real"
+        "Que es 0,52, y que habría que experimentar menos veces para no desviarse",
+        "Que es 520/1 000 = 0,52, y que habría que experimentar más veces, porque mientras más grande el n, más se acerca a la real"
       ],
       "correcta": 3,
       "explicacion": "La frecuencia relativa es cuántas veces ocurrió entre cuántas veces probaste. Y su regla es que crece en precisión con n: por eso se escribe como un límite cuando n tiende a infinito."
@@ -152,7 +152,7 @@
       "nivel": "comprension",
       "enunciado": "En el examen te dicen «se seleccionan dos productos sin reemplazo» y nada más. En otro te dicen «se seleccionan dos productos sin reemplazo, uno tras otro».\n\n¿Qué se infiere en cada caso?",
       "opciones": [
-        "El primero SIN orden (combinatorias) y el segundo CON orden (permutaciones), que es justo lo que dice el dato curioso del apunte",
+        "El primero sin orden (combinatorias) y el segundo con orden (permutaciones), que es justo lo que dice el dato curioso del apunte",
         "Los dos con orden, porque sin reemplazo siempre importa el orden",
         "Los dos sin orden, porque nunca aclaran nada",
         "El primero con orden y el segundo sin orden"

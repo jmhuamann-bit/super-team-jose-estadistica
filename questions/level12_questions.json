@@ -51,7 +51,7 @@
         "Sí: son el dato más chico y el más grande de la distribución",
         "Sí, pero solo cuando los datos están agrupados",
         "Solo existe el P100; el P0 no",
-        "NO: un cuantil tiene que partir la distribución en DOS partes, y ahí no queda nada de un lado"
+        "No: un cuantil tiene que partir la distribución en dos partes, y ahí no queda nada de un lado"
       ],
       "correcta": 3,
       "explicacion": "Por definición un cuantil divide la distribución en dos. El P0 no dejaría nada por debajo y el P100 no dejaría nada por encima, así que no parten nada. Lo mismo pasa con el D0 y el D10, y con el Q0 y el Q4."
@@ -113,7 +113,7 @@
       "nivel": "aplicacion",
       "enunciado": "JEFE 2/3. Con esa misma tabla, el P99 sale 1,89 y el P1 sale 1,41.\n\n¿Cuánto vale el RANGO PERCENTÍLICO y qué captura?",
       "opciones": [
-        "0,48 m, y captura al 98 % CENTRAL de los datos",
+        "0,48 m, y captura al 98 % central de los datos",
         "1,89 m, que es directamente el P99",
         "98 %, que es la resta de los dos porcentajes",
         "3,30 m, sumando los dos percentiles"
@@ -129,7 +129,7 @@
         "Entre decil y decil siempre hay la misma distancia",
         "El D1 representa al 10 % de los datos",
         "Los deciles y los cuartiles necesitan fórmulas propias, distintas de la del percentil",
-        "El RIQ = Q3 − Q1 captura al 50 % CENTRAL y el RID = D9 − D1 al 80 % CENTRAL; y Q2 = D5 = P50 = la mediana"
+        "El RIQ = Q3 − Q1 captura al 50 % central y el RID = D9 − D1 al 80 % central; y Q2 = D5 = P50 = la mediana"
       ],
       "correcta": 3,
       "explicacion": "No hay fórmulas nuevas: un decil o un cuartil se convierte a percentil (D4 = P40, Q3 = P75) y listo. Las distancias entre ellos NO son iguales: cada tramo encierra su porcentaje, pero puede ser corto o larguísimo. Y el D1 no representa al 10 %: es un valor que deja 10 % abajo y 90 % arriba."

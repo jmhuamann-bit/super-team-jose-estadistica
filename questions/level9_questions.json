@@ -25,7 +25,7 @@
         "No, ningún eje acepta negativos",
         "Solo el eje X puede tenerlos",
         "Los dos ejes pueden tenerlos sin problema",
-        "El eje Y SÍ puede tener negativos; el eje X, que es el tiempo, NO"
+        "El eje Y sí puede tener negativos; el eje X, que es el tiempo, no"
       ],
       "correcta": 3,
       "explicacion": "La variable puede caer por debajo de cero, como acá o con la temperatura. Pero el tiempo no retrocede: el eje X siempre avanza."
@@ -37,7 +37,7 @@
       "opciones": [
         "Con cuantitativas continuas",
         "Con cuantitativas discretas",
-        "SIEMPRE con cualitativas NOMINALES, nunca jerárquicas",
+        "Siempre con cualitativas nominales, nunca jerárquicas",
         "Con cualquiera, por eso es especial"
       ],
       "correcta": 2,
@@ -49,7 +49,7 @@
       "enunciado": "Un vecindario registra 4 meses: consumo de agua en LITROS (60 000 · 70 000 · 150 000 · 80 000) y gasto en SOLES (300 · 400 · 200 · 600).\n\n¿Cómo los grafica juntos?",
       "opciones": [
         "En un solo eje, poniendo las dos series encima",
-        "Con un gráfico de DOBLE EJE: los litros en un eje y los soles en el otro",
+        "Con un gráfico de doble eje: los litros en un eje y los soles en el otro",
         "Solo se puede graficar una de las dos",
         "Convirtiendo los litros a soles"
       ],
@@ -64,7 +64,7 @@
         "Nada, siempre necesitan doble eje",
         "Dividir la de unidades entre 100",
         "Sumarlas y graficar el total",
-        "Adaptar las DOS a porcentaje de variación, y ahí sí comparten eje"
+        "Adaptar las dos a porcentaje de variación, y ahí sí comparten eje"
       ],
       "correcta": 3,
       "explicacion": "Si conviertes la serie de unidades a su variación porcentual, las dos pasan a medirse en lo mismo y comparten eje sin problema. Y no olvides la leyenda para saber cuál es cuál."
@@ -74,7 +74,7 @@
       "nivel": "comprension",
       "enunciado": "Armas la tabla del Pareto y una de las categorías es «otros», que casi siempre tiene poca frecuencia.\n\n¿Dónde la colocas?",
       "opciones": [
-        "SIEMPRE al final, aunque no sea la de menor frecuencia",
+        "Siempre al final, aunque no sea la de menor frecuencia",
         "Donde le toque según su frecuencia",
         "Al inicio, para sacarla del camino",
         "Se elimina de la tabla"
@@ -129,7 +129,7 @@
         "Que es decreciente, por la caída de 2020",
         "Que es constante, porque empieza y termina en miles",
         "Que no se puede concluir con solo 6 años",
-        "Que la TENDENCIA es CRECIENTE: de 4 500 a 8 900, aunque con una caída fuerte en 2020"
+        "Que la tendencia es creciente: de 4 500 a 8 900, aunque con una caída fuerte en 2020"
       ],
       "correcta": 3,
       "explicacion": "La conclusión de una serie de tiempo es su tendencia, y se lee comparando el inicio con el final. El bajón de 2020 vale mencionarlo, pero no la cambia."

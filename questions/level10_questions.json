@@ -24,7 +24,7 @@
       "opciones": [
         "La descriptiva estima con la muestra y la inferencial calcula con la población",
         "Las dos calculan; la única diferencia es el tamaño de los datos",
-        "La descriptiva CALCULA con toda la data; la inferencial ESTIMA a partir de la muestra aleatoria",
+        "La descriptiva calcula con toda la data; la inferencial estima a partir de la muestra aleatoria",
         "La descriptiva hace las dos cosas, porque además es la que recolecta los datos"
       ],
       "correcta": 2,

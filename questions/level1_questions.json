@@ -113,9 +113,9 @@
       "nivel": "aplicacion",
       "enunciado": "PREGUNTA DE PARCIAL. Marque la alternativa correcta:",
       "opciones": [
-        "Una muestra NO aleatoria PUEDE ser representativa",
-        "Una muestra aleatoria SIEMPRE es representativa",
-        "Una muestra NO aleatoria SIEMPRE es representativa",
+        "Una muestra no aleatoria puede ser representativa",
+        "Una muestra aleatoria siempre es representativa",
+        "Una muestra no aleatoria siempre es representativa",
         "Una muestra dirigida nunca llega a ser representativa"
       ],
       "correcta": 0,

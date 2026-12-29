@@ -9,7 +9,7 @@
       "nivel": "comprension",
       "enunciado": "Un experimento aleatorio es aquel cuyo resultado no se puede precisar con certeza, y el espacio muestral Ω es el conjunto de todos sus resultados posibles. Lanzas una moneda dos veces, así que Ω = {CC, CS, SC, SS}, y defines X = número de caras.\n\n¿Qué es exactamente X?",
       "opciones": [
-        "Una FUNCIÓN que le asigna un valor numérico a cada resultado del experimento: su dominio es el espacio muestral {CC, CS, SC, SS} y su rango es {0, 1, 2}",
+        "Una función que le asigna un valor numérico a cada resultado del experimento: su dominio es el espacio muestral {CC, CS, SC, SS} y su rango es {0, 1, 2}",
         "El espacio muestral mismo, nada más que escrito con números en vez de letras",
         "Un resultado del experimento, o sea uno de los cuatro elementos de Ω",
         "Una probabilidad, porque los valores que toma siempre están entre 0 y 1"
@@ -24,7 +24,7 @@
       "opciones": [
         "Todas son discretas, porque todas se pueden escribir con un número",
         "La (1) y la (2) son discretas; la (3) y la (4) son continuas",
-        "La (1) y la (4) son DISCRETAS, porque se CUENTAN; la (2) y la (3) son CONTINUAS, porque se MIDEN y pueden tener decimales",
+        "La (1) y la (4) son discretas, porque se cuentan; la (2) y la (3) son continuas, porque se miden y pueden tener decimales",
         "La (2) y la (3) son discretas, porque el instrumento siempre termina dando un valor exacto con dos decimales"
       ],
       "correcta": 2,
@@ -51,7 +51,7 @@
         "Que f(x) sume 1 y que cada valor sea positivo; la acumulada puede subir o bajar según los datos",
         "Que cada f(x) esté entre 0 y 1; y el «d.o.m» solo se escribe en la acumulada",
         "Que la suma de f(x) sea 1 y que F(x) termine valiendo 0, porque la probabilidad acumulada se va agotando",
-        "Cada f(x) tiene que estar entre 0 y 1 y todas deben sumar 1. En la NO acumulada siempre se agrega al final el «d.o.m» (de otro modo), y la acumulada F(x) es continua por tramos y NO decreciente: crece o se queda igual, pero nunca baja"
+        "Cada f(x) tiene que estar entre 0 y 1 y todas deben sumar 1. En la no acumulada siempre se agrega al final el «d.o.m» (de otro modo), y la acumulada F(x) es continua por tramos y no decreciente: crece o se queda igual, pero nunca baja"
       ],
       "correcta": 3,
       "explicacion": "Las dos condiciones de siempre, más los dos detalles de la escritura: el d.o.m va en la no acumulada, y la acumulada nunca puede bajar porque lo único que hace es ir sumando probabilidades."
@@ -88,7 +88,7 @@
       "enunciado": "Una variable X tiene E(X) = 3 y VAR(X) = 0,6. Ahora a cada dato se le multiplica por 5 y se le suma 10, o sea Y = 5X + 10.\n\n¿Cuánto valen E(Y) y VAR(Y)?",
       "opciones": [
         "E(Y) = 25 y VAR(Y) = 13, aplicándole a las dos exactamente la misma transformación",
-        "E(Y) = 25 y VAR(Y) = 15: la media se multiplica y se suma igual que el dato, pero la varianza solo se multiplica, y por la constante AL CUADRADO (5² × 0,6)",
+        "E(Y) = 25 y VAR(Y) = 15: la media se multiplica y se suma igual que el dato, pero la varianza solo se multiplica, y por la constante al cuadrado (5² × 0,6)",
         "E(Y) = 15 y VAR(Y) = 3, porque la suma de 10 no afecta a ninguna de las dos",
         "E(Y) = 25 y VAR(Y) = 0,6, porque la varianza nunca cambia con una transformación"
       ],
@@ -103,7 +103,7 @@
         "Cambió porque se multiplicó por 5; si solo se hubiera sumado 10, el CV se habría quedado igual",
         "Cambió porque el CV se mueve con cualquier transformación, sea suma o multiplicación",
         "No debería haber cambiado: en alguna parte hay un error de cálculo",
-        "Cambió por la SUMA de 10, que mueve la media pero no la desviación. Si solo se multiplicaba por 5, el CV se quedaba en 25,82%, porque la constante se cancela arriba y abajo"
+        "Cambió por la suma de 10, que mueve la media pero no la desviación. Si solo se multiplicaba por 5, el CV se quedaba en 25,82%, porque la constante se cancela arriba y abajo"
       ],
       "correcta": 3,
       "explicacion": "La regla del apunte: sumar k SÍ cambia el CV (la media lo fregó) y multiplicar por k NO lo cambia (la media lo arregló). Rango, varianza y desviación, en cambio, no se mueven con la suma."

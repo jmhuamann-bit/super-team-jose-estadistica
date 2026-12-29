@@ -49,7 +49,7 @@
       "enunciado": "LOS TRES REDONDEOS de Sturges. ¿Cuál va con cuál?",
       "opciones": [
         "Los tres con redondeo común",
-        "K con redondeo COMÚN · TIC SIEMPRE por EXCESO · la marca de clase NUNCA se redondea",
+        "K con redondeo común · TIC siempre por exceso · la marca de clase nunca se redondea",
         "K por exceso · TIC común · la marca de clase por exceso",
         "K nunca se redondea · TIC común · la marca de clase por exceso"
       ],
@@ -64,7 +64,7 @@
         "Porque así los intervalos quedan más bonitos",
         "Porque el TIC no puede tener decimales",
         "Porque es la única forma de que la marca de clase sea exacta",
-        "Para que el dato MÁS GRANDE entre en el último intervalo y no quede nada fuera de la tabla"
+        "Para que el dato más grande entre en el último intervalo y no quede nada fuera de la tabla"
       ],
       "correcta": 3,
       "explicacion": "Si redondearas hacia abajo, los intervalos sumarían menos que el rango real y el dato mayor se quedaría afuera. Subiendo el TIC te sobra un pelín de espacio, que es justo lo que quieres: que todos los datos tengan dónde caer."
@@ -74,7 +74,7 @@
       "nivel": "comprension",
       "enunciado": "STURGES vs TALLO Y HOJA: el PRIMER intervalo.\n\n¿En qué se diferencian?",
       "opciones": [
-        "En Sturges el primer intervalo SIEMPRE inicia con el valor mínimo; en tallo y hoja no necesariamente (puede coincidir por casualidad)",
+        "En Sturges el primer intervalo siempre inicia con el valor mínimo; en tallo y hoja no necesariamente (puede coincidir por casualidad)",
         "En los dos siempre inicia con el valor mínimo",
         "En tallo y hoja siempre inicia con el mínimo; en Sturges no",
         "En ninguno de los dos importa dónde inicia"
@@ -101,7 +101,7 @@
       "enunciado": "JEFE 1/3 — El ÚLTIMO intervalo. ¿Qué diferencia hay entre los dos métodos?",
       "opciones": [
         "En los dos el límite superior siempre coincide con el dato mayor",
-        "En tallo y hoja NUNCA coincide con el dato mayor (siempre «a menos de»); en Sturges sí puede coincidir cuando el TIC sale exacto, y ahí se usa «hasta»",
+        "En tallo y hoja nunca coincide con el dato mayor (siempre «a menos de»); en Sturges sí puede coincidir cuando el TIC sale exacto, y ahí se usa «hasta»",
         "En Sturges nunca coincide; en tallo y hoja siempre sí",
         "En ninguno de los dos se usa «a menos de»"
       ],
@@ -116,7 +116,7 @@
         "Solo fi, fri y pi",
         "Solo las acumuladas Fi, Fri y Pi",
         "Solo la marca de clase y la fi",
-        "Las SIMPLES (fi, fri, pi) Y las ACUMULADAS (Fi, Fri, Pi), además de la marca de clase Mi"
+        "Las simples (fi, fri, pi) Y las acumuladas (Fi, Fri, Pi), además de la marca de clase Mi"
       ],
       "correcta": 3,
       "explicacion": "«Completa» significa las dos familias: las simples dicen cuánto hay en cada intervalo y las acumuladas cuánto se lleva sumado hasta ahí. Y la Mi es el punto medio del intervalo, que representa a los datos que perdieron su identidad al agruparse. Para la PC1, recuerda rotularlas con su significado real."

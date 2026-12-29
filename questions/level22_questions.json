@@ -12,7 +12,7 @@
         "X ~ N(50; 9), con la desviación adentro, y se grafica con un gráfico de bastones",
         "X ~ N(9; 50), primero la dispersión y después el centro, y se dibuja como curva",
         "X ~ B(50; 9), porque el precio tiene un valor de éxito y uno de fracaso por libro",
-        "X ~ N(50; 9²): el segundo parámetro es la VARIANZA, y al ser continua va como curva"
+        "X ~ N(50; 9²): el segundo parámetro es la varianza, y al ser continua va como curva"
       ],
       "correcta": 3,
       "explicacion": "La notación es X ~ N(μ; σ²) y el «~» se lee «se distribuye como». El segundo lugar es para la VARIANZA, no para la desviación. Y como la variable es continua, el dibujo es una curva, no bastones: los bastones son de la binomial, que es discreta."

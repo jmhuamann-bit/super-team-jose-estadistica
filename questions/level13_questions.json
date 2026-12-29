@@ -36,7 +36,7 @@
       "enunciado": "Dos grupos de datos:\nA → 1 · 2 · 3 · 4 · 5 · 6 · 7 · 8\nB → 1 · 1 · 1 · 1 · 1 · 1 · 1 · 8\n\n¿Tienen el mismo rango? ¿Y la misma dispersión entre dato y dato?",
       "opciones": [
         "Tienen rangos distintos y dispersiones distintas",
-        "El MISMO rango (7), pero los datos están repartidos de forma completamente distinta: por eso el rango NO es confiable",
+        "El mismo rango (7), pero los datos están repartidos de forma completamente distinta: por eso el rango no es confiable",
         "El mismo rango y exactamente la misma dispersión",
         "El rango de B es mayor, porque tiene un 8 solitario"
       ],
@@ -50,7 +50,7 @@
       "opciones": [
         "Puede salir negativo si hay datos negativos",
         "Si le sumas 10 a cada dato, el rango sube 10",
-        "Si le sumas K a cada dato el rango NO cambia; si los multiplicas por K, el rango nuevo es K veces el anterior",
+        "Si le sumas K a cada dato el rango no cambia; si los multiplicas por K, el rango nuevo es K veces el anterior",
         "Si multiplicas por K, el rango se queda igual"
       ],
       "correcta": 2,
@@ -102,7 +102,7 @@
       "opciones": [
         "Los PUCPinos, porque 3 es mayor que 1",
         "Los UPapis, porque llegan menos tarde",
-        "No se pueden comparar con la desviación estándar porque los promedios son distintos. Con el CV los dos dan 10 %: tienen la MISMA variabilidad relativa",
+        "No se pueden comparar con la desviación estándar porque los promedios son distintos. Con el CV los dos dan 10 %: tienen la misma variabilidad relativa",
         "Los PUCPinos, porque su promedio también es más alto"
       ],
       "correcta": 2,
@@ -116,7 +116,7 @@
         "Se puede calcular siempre, incluso cuando el promedio es 0",
         "Tiene la misma unidad de medida que los datos",
         "Es la segunda mejor medida, después de la desviación estándar",
-        "NO se puede calcular si el promedio es 0, y es la MEJOR medida para interpretar y para comparar la dispersión"
+        "No se puede calcular si el promedio es 0, y es la mejor medida para interpretar y para comparar la dispersión"
       ],
       "correcta": 3,
       "explicacion": "El CV divide entre el promedio, así que con promedio 0 queda indefinido. Sale como porcentaje, sin unidad, y por eso mismo es la mejor para interpretar y para comparar dos grupos distintos. La desviación estándar queda en segundo lugar."
@@ -127,7 +127,7 @@
       "enunciado": "JEFE 3/3. A todos los datos les multiplicas por 10.\n\n¿Qué les pasa al rango, a la varianza, a la desviación estándar y al CV?",
       "opciones": [
         "Los cuatro se multiplican por 10",
-        "El rango y la desviación se multiplican por 10, la varianza por 100 y el CV NO cambia",
+        "El rango y la desviación se multiplican por 10, la varianza por 100 y el CV no cambia",
         "Los cuatro se multiplican por 100",
         "Ninguno cambia: son medidas de dispersión"
       ],
